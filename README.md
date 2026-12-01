@@ -1,2 +1,3 @@
 # demo-clawo
-clawo – Demo-Website (Kanzlei, Köln)
+
+Demo-Website für clawo (Kanzlei, Köln). Statische Seite, ausgeliefert über GitHub Pages (gh-pages).
